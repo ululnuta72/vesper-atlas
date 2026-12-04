@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vesper Atlas — Chart the Silent Reach</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="shell" aria-label="Vesper Atlas space exploration game">
+    <section id="stageWrap">
+      <canvas id="stage" width="920" height="720" aria-label="Star chart and planetary surface view"></canvas>
+      <div id="banner">
+        <div>
+          <p class="eyebrow">Survey vessel VESPER · Silent Reach expedition</p>
+          <h1>Vesper Atlas</h1>
+        </div>
+        <div id="objective">Chart 10 worlds, recover 3 relics, then bring the atlas home.</div>
+      </div>
+      <div id="toast" role="status" aria-live="polite"></div>
+      <div id="overlay"></div>
+    </section>
+
+    <aside id="panel" aria-label="Ship instruments and expedition log">
+      <section class="card mission">
+        <h2>Expedition</h2>
+        <div class="meterGrid">
+          <div><span>Fuel</span><strong id="fuelVal">100</strong><div class="bar"><i id="fuelBar"></i></div></div>
+          <div><span>Hull</span><strong id="hullVal">100</strong><div class="bar"><i id="hullBar"></i></div></div>
+          <div><span>Sols left</span><strong id="solsVal">30</strong><div class="bar"><i id="solsBar"></i></div></div>
+          <div><span>Samples</span><strong id="samplesVal">0</strong><div class="bar"><i id="samplesBar"></i></div></div>
+        </div>
+        <div class="scoreLine"><span>Charted <b id="chartVal">0/14</b></span><span>Relics <b id="relicVal">0/3</b></span><span>Score <b id="scoreVal">0</b></span></div>
+        <div id="upgrades" class="chips"></div>
+      </section>
+
+      <section class="card">
+        <h2 id="targetTitle">No course selected</h2>
+        <p id="targetText">Click a world or station. Use W A S D or arrow keys to thrust; your ship keeps drifting until you brake.</p>
+        <div id="targetMeta" class="meta"></div>
+        <div class="actions">
+          <button id="courseBtn" type="button">Set course</button>
+          <button id="scanBtn" type="button">Scan</button>
+          <button id="landBtn" type="button">Land rover</button>
+          <button id="serviceBtn" type="button">Service</button>
+        </div>
+        <div class="actions secondary">
+          <button id="brakeBtn" type="button">Brake</button>
+          <button id="homeBtn" type="button">Return home</button>
+          <button id="restartBtn" type="button">New expedition</button>
+        </div>
+      </section>
+
+      <section class="card logCard">
+        <h2>Expedition log</h2>
+        <ol id="log"></ol>
+      </section>
+
+      <section class="card controls">
+        <h2>Controls</h2>
+        <p><b>WASD / arrows</b> thrust · <b>Shift</b> brake · <b>Space</b> scan · <b>E</b> collect on surface · <b>Click</b> select or set a waypoint</p>
+      </section>
+    </aside>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
