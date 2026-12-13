@@ -27,3 +27,13 @@ Then open http://localhost:8080.
 - `screenshots/` — browser renders from the game's `?shot=` scenes in `shots.json`
 
 Licensed under the MIT License.
+
+## Screenshots
+
+![Vesper Atlas — Chart](screenshots/1-chart.jpg)
+
+![Vesper Atlas — Surface](screenshots/2-surface.jpg)
+
+![Vesper Atlas — Discovery](screenshots/3-discovery.jpg)
+
+![Vesper Atlas — Return](screenshots/4-return.jpg)
